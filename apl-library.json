@@ -1,0 +1,20 @@
+{
+  "name": "gevent",
+  "package": "gevent",
+  "version": "1.0.0",
+  "title": "مكتبة gevent — التزامن بـ greenlets للغة APL",
+  "description": "التزامن بـ greenlets. كلمات عربية للغة APL تلف حزمة gevent.",
+  "entry": "gevent_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gevent"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gevent"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gevent"
+}
