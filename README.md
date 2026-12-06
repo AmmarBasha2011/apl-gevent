@@ -24,7 +24,7 @@ pip install gevent
 
 ## الكلمات اللي بتضيفها
 
-**1377 عنصراً عربياً** (الدوال: 558، الثوابت: 819).
+**1376 عنصراً عربياً** (الدوال: 557، الثوابت: 819).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -422,7 +422,6 @@ pip install gevent
 | `جيفنت_ليبيف_كوريسيكست_سيجنال` | `gevent.libev.corecext.signal` | دالة |
 | `جيفنت_ليبيف_كوريسيكست_فورك` | `gevent.libev.corecext.fork` | دالة |
 | `جيفنت_ليبيف_كوريسيكست_لوب` | `gevent.libev.corecext.loop` | دالة |
-| `جيفنت_ليبيف_كوريسيكست_لوب_اسينك` | `gevent.libev.corecext.loop.async` | دالة |
 | `جيفنت_ليبيف_كوريسيكست_لوب_اسينك_2` | `gevent.libev.corecext.loop.async_` | دالة |
 | `جيفنت_ليبيف_كوريسيكست_لوب_بريبار` | `gevent.libev.corecext.loop.prepare` | دالة |
 | `جيفنت_ليبيف_كوريسيكست_لوب_بريك` | `gevent.libev.corecext.loop.break_` | دالة |
