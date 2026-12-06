@@ -403,7 +403,6 @@ GEVENT_FUNCS = {
     "جيفنت_ليبيف_كوريسيكست_سيجنال": "gevent.libev.corecext.signal",
     "جيفنت_ليبيف_كوريسيكست_فورك": "gevent.libev.corecext.fork",
     "جيفنت_ليبيف_كوريسيكست_لوب": "gevent.libev.corecext.loop",
-    "جيفنت_ليبيف_كوريسيكست_لوب_اسينك": "gevent.libev.corecext.loop.async",
     "جيفنت_ليبيف_كوريسيكست_لوب_اسينك_2": "gevent.libev.corecext.loop.async_",
     "جيفنت_ليبيف_كوريسيكست_لوب_بريبار": "gevent.libev.corecext.loop.prepare",
     "جيفنت_ليبيف_كوريسيكست_لوب_بريك": "gevent.libev.corecext.loop.break_",
