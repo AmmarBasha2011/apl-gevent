@@ -1,0 +1,15 @@
+{
+ "lib": "gevent",
+ "published_words": 1377,
+ "published_funcs": 558,
+ "published_consts": 819,
+ "dropped_syntax": 1,
+ "dropped_paths": [
+  "gevent.libev.corecext.loop.async"
+ ],
+ "reason": "path is not a valid Python expression (a module segment starting with a digit, or a path the parser rejects), so the word can never run",
+ "after_words": 1376,
+ "after_funcs": 557,
+ "after_consts": 819,
+ "operation": "surgical drop, generated file edited in place, nothing else changed"
+}
