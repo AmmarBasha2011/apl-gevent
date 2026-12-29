@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة gevent للغة APL
 
 التزامن بـ greenlets. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gevent`.
